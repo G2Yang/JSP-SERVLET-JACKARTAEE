@@ -1,0 +1,93 @@
+/* Asegura que el header esté arriba y ocupe todo el ancho */
+.onlygal-header {
+    position: sticky !important; /* Usa 'fixed' si quieres que se quede arriba al hacer scroll */
+    top: 0;
+    left: 0;
+    display: block;
+    width: 100%;
+    z-index: 1000;
+    background-color: #f8f8f8;
+    border-bottom: 1px solid #ddd;
+    box-sizing: border-box;
+    padding: 10px !important;
+}
+
+
+/* Elimina márgenes que podrían empujar el header hacia abajo */
+body {
+    margin: 0;
+    padding: 0;
+}
+
+/* Si usas algún contenedor principal, asegúrate de no tener padding-top innecesario */
+.main-container, .page-wrapper {
+    margin-top: 0;
+    padding-top: 0;
+}
+
+/* Resto de estilos igual que antes */
+.top-bar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 0.9em;
+    color: #333;
+}
+
+.contact-info {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+}
+
+.phone-number {
+    color: #0078d4;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.icons {
+    display: flex;
+    gap: 15px;
+}
+
+.icon-link {
+    text-decoration: none;
+    color: #555;
+}
+
+.main-header {
+    text-align: center;
+    margin-top: 10px;
+}
+
+.logo {
+    font-size: 2em;
+    color: #0078d4;
+    margin: 0;
+}
+
+.tagline {
+    font-size: 1em;
+    color: #666;
+    margin: 5px 0 15px;
+}
+
+.nav-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+.nav-btn {
+    background-color: #0078d4;
+    color: white;
+    padding: 8px 16px;
+    text-decoration: none;
+    border-radius: 4px;
+    font-weight: bold;
+}
+
+.nav-btn:hover {
+    background-color: #005a9e;
+}
